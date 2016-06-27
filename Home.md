@@ -15,7 +15,7 @@ Specifies the size of the top and bottom viewport. If px is not given, the value
 - leftRight: 50:50, 35px:30  
 Specifies the size of the left and right viewport. If px is not given, the value is treated precental.  
 
-showViewports:  
+showViewports  
 Used for debugging. Could be false, all, top, bottom, left or right.
 
 **Functions**
