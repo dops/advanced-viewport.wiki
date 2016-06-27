@@ -6,7 +6,7 @@ threshold
 The threshold for all four sides in px.
 
 thresholdTop, thresholdBottom, thresholdLeft, thresholdRight:
-The threshold for the appropriste side. Overrides teh value of "threshold".
+>The threshold for the appropriste side. Overrides teh value of "threshold".
 
 segmentation
 An array with two possible values:
